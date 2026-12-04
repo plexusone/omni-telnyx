@@ -10,8 +10,8 @@ github.com/plexusone/omnillm-core v0.18.1 h1:Pp/F7L9edGlPtd/OvTq39/H2XttIXRN9K5c
 github.com/plexusone/omnillm-core v0.18.1/go.mod h1:qX6C1tOcLoDa6C4sgMUUgjX/zjM9CfBXG/pmnK7lveA=
 github.com/plexusone/omnivoice-core v0.19.0 h1:W2/9SysMqW5AqvSAr19jz5mXs9GD0RQ6FRRD2uKWQ78=
 github.com/plexusone/omnivoice-core v0.19.0/go.mod h1:3vrybRusrdZnXQjpNavdTN1sf2HAw905MXoKghhTUqw=
-github.com/team-telnyx/telnyx-go/v4 v4.107.0 h1:0DCHULWn86vaI/DVtP8GElStXv0YhYpyv7SYDdP6b+U=
-github.com/team-telnyx/telnyx-go/v4 v4.107.0/go.mod h1:a8Z4CX3XKpxpziKboMKXe3Ds4hZ1ImAnZ1mQm5QxHyw=
+github.com/team-telnyx/telnyx-go/v4 v4.108.0 h1:cQxDcXmf0klp/xkYwR8pxT5/iQpxPZ4d95MRys692ts=
+github.com/team-telnyx/telnyx-go/v4 v4.108.0/go.mod h1:a8Z4CX3XKpxpziKboMKXe3Ds4hZ1ImAnZ1mQm5QxHyw=
 github.com/tidwall/gjson v1.14.2/go.mod h1:/wbyibRr2FHMks5tjHJ5F8dMZh3AcwJEMf5vlfC0lxk=
 github.com/tidwall/gjson v1.20.0 h1:+agJ3rEzKcCXKDKo0ml26UROcpcAlnZyjq+TjbY5Fto=
 github.com/tidwall/gjson v1.20.0/go.mod h1:V37/opeE/JbLUOfH0QTXiNez2l0RUjYUhpT4szFQAfc=
